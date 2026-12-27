@@ -1,0 +1,1238 @@
+{
+  "schemaVersion": 1,
+  "id": "zone_01_village",
+  "order": 1,
+  "slug": "village",
+  "titleEn": "Sunlit Village",
+  "titleAr": "قرية الفناء المشمس",
+  "subtitleAr": "الساحة الأولى · تعلّم أساسيات التواصل اليومي في قلب القرية",
+  "cefr": "A2",
+  "communicativeFocusAr": "التحيّات، الطلب المؤدّب، السؤال عن الاتجاهات، والروتين اليومي",
+  "learningObjectiveAr": "تحدّث مع سكّان القرية الأربعة، استكشف المعالم التفاعلية، وابنِ جملًا إنجليزية سليمة لإتمام 80% على الأقل وفتح المنطقة التالية.",
+  "unlockThreshold": 0.8,
+  "playableRadius": 36,
+  "terrainExtent": 170,
+  "spawn": {
+    "x": 0,
+    "y": 0,
+    "z": 17.5,
+    "facingYaw": 3.14159
+  },
+  "palette": {
+    "skyTop": "#3e78a8",
+    "skyHorizon": "#edd6b3",
+    "fogColor": "#ead4b5",
+    "fogNear": 36,
+    "fogFar": 115,
+    "groundBase": "#b7a278",
+    "groundAccent": "#8fa064",
+    "pathColor": "#d2c3a4",
+    "wallPrimary": "#e7d7bc",
+    "wallSecondary": "#cfb48f",
+    "roofColor": "#b45d3a",
+    "trimColor": "#6a4c32",
+    "foliagePrimary": "#5c7a48",
+    "foliageSecondary": "#7c9457",
+    "waterColor": "#2d7e9e",
+    "sunColor": "#ffe4ba",
+    "sunIntensity": 2.35,
+    "hemiSkyColor": "#a8d2f0",
+    "hemiGroundColor": "#8f7451",
+    "hemiIntensity": 0.95,
+    "exposure": 1.08
+  },
+  "buildings": [
+    {
+      "id": "bld_fountain",
+      "kind": "clock_fountain",
+      "x": 0,
+      "z": 0,
+      "rotationY": 0,
+      "scale": 1.0,
+      "accentColor": "#2d7e9e",
+      "labelEn": "Babel Fountain",
+      "labelAr": "نافورة بابل"
+    },
+    {
+      "id": "bld_gate_north",
+      "kind": "stone_arch",
+      "x": 0,
+      "z": -22,
+      "rotationY": 0,
+      "scale": 1.15,
+      "accentColor": "#a67545",
+      "labelEn": "Market Gate",
+      "labelAr": "بوابة السوق"
+    },
+    {
+      "id": "bld_bakery",
+      "kind": "bakery_stall",
+      "x": -11.5,
+      "z": 2.5,
+      "rotationY": 1.35,
+      "scale": 1.0,
+      "accentColor": "#c35d3b",
+      "labelEn": "Lina's Bakery",
+      "labelAr": "مخبز لينا"
+    },
+    {
+      "id": "bld_house_west",
+      "kind": "house_courtyard",
+      "x": -18.5,
+      "z": -7.5,
+      "rotationY": 0.65,
+      "scale": 1.05,
+      "accentColor": "#b45d3a"
+    },
+    {
+      "id": "bld_house_east",
+      "kind": "house_courtyard",
+      "x": 18.0,
+      "z": -6.5,
+      "rotationY": -0.75,
+      "scale": 1.0,
+      "accentColor": "#4c7288"
+    },
+    {
+      "id": "bld_library_hall",
+      "kind": "library_hall",
+      "x": 15.5,
+      "z": 7.5,
+      "rotationY": -1.85,
+      "scale": 1.0,
+      "accentColor": "#3e6257",
+      "labelEn": "Village Archive",
+      "labelAr": "دار المخطوطات"
+    },
+    {
+      "id": "bld_house_sw",
+      "kind": "house_tower",
+      "x": -17.0,
+      "z": 13.5,
+      "rotationY": 2.15,
+      "scale": 0.95,
+      "accentColor": "#b88246"
+    },
+    {
+      "id": "bld_awning_ne",
+      "kind": "market_awning",
+      "x": 10.5,
+      "z": -12.5,
+      "rotationY": -0.55,
+      "scale": 1.0,
+      "accentColor": "#2e6d84"
+    },
+    {
+      "id": "bld_well_east",
+      "kind": "well",
+      "x": 11.2,
+      "z": 1.5,
+      "rotationY": 0.4,
+      "scale": 0.95
+    },
+    {
+      "id": "bld_signpost",
+      "kind": "signpost",
+      "x": 4.2,
+      "z": 9.8,
+      "rotationY": -0.45,
+      "scale": 1.0
+    }
+  ],
+  "propClusters": [
+    {
+      "id": "cluster_olive_trees",
+      "type": "tree_olive",
+      "count": 26,
+      "areaRadius": 54,
+      "minRadiusFromCenter": 24,
+      "seed": 101,
+      "positions": [
+        { "x": -9.5, "z": 12.2, "scale": 0.95, "rotY": 0.4 },
+        { "x": 8.8, "z": 14.5, "scale": 1.05, "rotY": 1.7 },
+        { "x": -13.0, "z": -16.5, "scale": 1.1, "rotY": 2.4 },
+        { "x": 14.5, "z": -18.0, "scale": 1.0, "rotY": 0.9 }
+      ]
+    },
+    {
+      "id": "cluster_cypress_trees",
+      "type": "tree_cypress",
+      "count": 22,
+      "areaRadius": 58,
+      "minRadiusFromCenter": 25,
+      "seed": 207,
+      "positions": [
+        { "x": -4.6, "z": -21.0, "scale": 1.15, "rotY": 0.2 },
+        { "x": 4.6, "z": -21.0, "scale": 1.1, "rotY": 1.5 }
+      ]
+    },
+    {
+      "id": "cluster_rocks",
+      "type": "rock",
+      "count": 32,
+      "areaRadius": 58,
+      "minRadiusFromCenter": 23,
+      "seed": 313
+    },
+    {
+      "id": "cluster_bushes",
+      "type": "bush",
+      "count": 34,
+      "areaRadius": 44,
+      "minRadiusFromCenter": 14,
+      "seed": 419
+    },
+    {
+      "id": "cluster_flowers",
+      "type": "flower",
+      "count": 48,
+      "areaRadius": 30,
+      "minRadiusFromCenter": 6.5,
+      "seed": 521
+    },
+    {
+      "id": "cluster_lanterns",
+      "type": "lantern_post",
+      "count": 8,
+      "areaRadius": 16,
+      "minRadiusFromCenter": 7,
+      "seed": 601,
+      "positions": [
+        { "x": -4.2, "z": 12.2, "scale": 1.0, "rotY": 0 },
+        { "x": 4.2, "z": -12.0, "scale": 1.0, "rotY": 0 },
+        { "x": -4.2, "z": -12.0, "scale": 1.0, "rotY": 0 },
+        { "x": -7.8, "z": 4.8, "scale": 1.0, "rotY": 0 },
+        { "x": 8.0, "z": 5.5, "scale": 1.0, "rotY": 0 },
+        { "x": -6.0, "z": -4.2, "scale": 1.0, "rotY": 0 },
+        { "x": 6.2, "z": -4.0, "scale": 1.0, "rotY": 0 },
+        { "x": 4.2, "z": 14.2, "scale": 1.0, "rotY": 0 }
+      ]
+    },
+    {
+      "id": "cluster_amphoras",
+      "type": "amphora",
+      "count": 6,
+      "areaRadius": 16,
+      "minRadiusFromCenter": 8,
+      "seed": 709,
+      "positions": [
+        { "x": -8.8, "z": 0.4, "scale": 1.05, "rotY": 0.3 },
+        { "x": -9.4, "z": 0.1, "scale": 0.85, "rotY": 1.2 },
+        { "x": 12.2, "z": 6.0, "scale": 1.1, "rotY": 0.8 },
+        { "x": 8.8, "z": -10.8, "scale": 0.95, "rotY": 2.1 },
+        { "x": 9.6, "z": -10.5, "scale": 0.8, "rotY": 0.4 },
+        { "x": -12.8, "z": 10.6, "scale": 1.0, "rotY": 1.9 }
+      ]
+    },
+    {
+      "id": "cluster_benches",
+      "type": "bench",
+      "count": 4,
+      "areaRadius": 10,
+      "minRadiusFromCenter": 5,
+      "seed": 811,
+      "positions": [
+        { "x": -5.6, "z": 0.0, "scale": 1.0, "rotY": 1.5708 },
+        { "x": 5.6, "z": 0.0, "scale": 1.0, "rotY": -1.5708 },
+        { "x": 0.0, "z": 6.2, "scale": 1.0, "rotY": 3.14159 },
+        { "x": 0.0, "z": -6.2, "scale": 1.0, "rotY": 0.0 }
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "npc_karim",
+      "nameEn": "Elder Karim",
+      "nameAr": "الشيخ كريم",
+      "roleAr": "مرشد القرية",
+      "x": -2.4,
+      "z": 9.6,
+      "rotationY": 0.38,
+      "robeColor": "#355c74",
+      "accentColor": "#d9a05b",
+      "skinTone": "#c6926c",
+      "hairColor": "#d4d0c7",
+      "headwear": "scarf",
+      "greetingEn": "Welcome to Sunlit Village, traveler! Where are you from?",
+      "greetingAr": "مرحبًا بك في قرية الفناء المشمس أيّها الرحّالة! من أين أنت؟",
+      "dialogue": [
+        {
+          "id": "d_karim_1",
+          "speaker": "npc",
+          "lineEn": "Good morning! Our village lies right before the Spice Market gate.",
+          "lineAr": "صباح الخير! تقع قريتنا مباشرةً أمام بوابة سوق التوابل.",
+          "gesture": "greet"
+        },
+        {
+          "id": "d_karim_2",
+          "speaker": "npc",
+          "lineEn": "Before you walk through the square, please introduce yourself clearly.",
+          "lineAr": "قبل أن تعبر الساحة، من فضلك قدّم نفسك بوضوح.",
+          "gesture": "point",
+          "encounterId": "enc_greeting_intro"
+        }
+      ],
+      "encounterIds": ["enc_greeting_intro"]
+    },
+    {
+      "id": "npc_lina",
+      "nameEn": "Lina",
+      "nameAr": "لينا الخبّازة",
+      "roleAr": "صاحبة المخبز",
+      "x": -8.2,
+      "z": 2.8,
+      "rotationY": 1.4,
+      "robeColor": "#b85c42",
+      "accentColor": "#f1dfb9",
+      "skinTone": "#d7a680",
+      "hairColor": "#3d2b1f",
+      "headwear": "scarf",
+      "greetingEn": "Fresh bread is ready! Would you like something warm?",
+      "greetingAr": "الخبز الطازج جاهز! هل ترغب في شيء دافئ؟",
+      "dialogue": [
+        {
+          "id": "d_lina_1",
+          "speaker": "npc",
+          "lineEn": "Every morning at seven, I bake warm flatbread and herbal tea.",
+          "lineAr": "كلّ صباح في السابعة أخبز الخبز الدافئ وأُعدّ شاي الأعشاب.",
+          "gesture": "greet"
+        },
+        {
+          "id": "d_lina_2",
+          "speaker": "npc",
+          "lineEn": "How do you ask politely for two loaves of bread and water?",
+          "lineAr": "كيف تطلب بأدب رغيفَي خبز وماءً؟",
+          "gesture": "think",
+          "encounterId": "enc_bakery_request"
+        }
+      ],
+      "encounterIds": ["enc_bakery_request"]
+    },
+    {
+      "id": "npc_tariq",
+      "nameEn": "Tariq",
+      "nameAr": "طارق المسافر",
+      "roleAr": "باحث عن البوابة",
+      "x": 7.6,
+      "z": -4.6,
+      "rotationY": -2.2,
+      "robeColor": "#4f6d4a",
+      "accentColor": "#c9a45f",
+      "skinTone": "#be8a63",
+      "hairColor": "#281e17",
+      "headwear": "fez",
+      "greetingEn": "Excuse me! I missed the morning cart yesterday and feel lost.",
+      "greetingAr": "عذرًا! فاتتني عربة الصباح أمس وأشعر أنني ضائع.",
+      "dialogue": [
+        {
+          "id": "d_tariq_1",
+          "speaker": "npc",
+          "lineEn": "Yesterday I arrived late, so I slept near the old stone bridge.",
+          "lineAr": "وصلتُ أمس متأخرًا، فنمتُ قرب الجسر الحجري القديم.",
+          "gesture": "think"
+        },
+        {
+          "id": "d_tariq_2",
+          "speaker": "npc",
+          "lineEn": "Ask me where the north gate is so we can check the signpost together.",
+          "lineAr": "اسألني أين تقع البوابة الشمالية كي نتفقد اللافتة معًا.",
+          "gesture": "point",
+          "encounterId": "enc_ask_directions"
+        },
+        {
+          "id": "d_tariq_3",
+          "speaker": "npc",
+          "lineEn": "By the way, tell me briefly what you did yesterday evening!",
+          "lineAr": "بالمناسبة، أخبرني باختصار عمّا فعلته مساء أمس!",
+          "gesture": "greet",
+          "encounterId": "enc_past_arrival"
+        }
+      ],
+      "encounterIds": ["enc_ask_directions", "enc_past_arrival"]
+    },
+    {
+      "id": "npc_nadia",
+      "nameEn": "Nadia",
+      "nameAr": "نادية الكاتبة",
+      "roleAr": "أمينة السجلات",
+      "x": 11.4,
+      "z": 6.4,
+      "rotationY": -1.85,
+      "robeColor": "#533f6b",
+      "accentColor": "#e2bd78",
+      "skinTone": "#dca986",
+      "hairColor": "#2d211b",
+      "headwear": "hood",
+      "greetingEn": "Welcome to the Archive! Routine builds mastery faster than haste.",
+      "greetingAr": "أهلًا بك في دار المخطوطات! الاستمرار يبني الإتقان أسرع من العجلة.",
+      "dialogue": [
+        {
+          "id": "d_nadia_1",
+          "speaker": "npc",
+          "lineEn": "We practice English every day right here by the courtyard fountain.",
+          "lineAr": "نتدرّب على الإنجليزية كل يوم هنا بجوار نافورة الفناء.",
+          "gesture": "greet"
+        },
+        {
+          "id": "d_nadia_2",
+          "speaker": "npc",
+          "lineEn": "Tell me about your daily study routine in one clear sentence.",
+          "lineAr": "أخبرني عن روتين دراستك اليومي في جملة واحدة واضحة.",
+          "gesture": "think",
+          "encounterId": "enc_daily_routine"
+        }
+      ],
+      "encounterIds": ["enc_daily_routine"]
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj_fountain_plaque",
+      "nameEn": "Fountain Plaque",
+      "nameAr": "لوحة النافورة",
+      "kind": "fountain_plaque",
+      "x": 0,
+      "z": 3.4,
+      "rotationY": 0,
+      "inspectTitleAr": "نقش نافورة بابل",
+      "inspectTextEn": "Listen carefully, speak kindly, and every door in the valley opens.",
+      "inspectTextAr": "استمع بعناية، تحدّث بلطف، وسينفتح أمامك كلّ باب في الوادي.",
+      "contextClueAr": "اضغط على أي كلمة إنجليزية لسماع نطقها بالسرعة العادية أو البطيئة وحفظها في دفترك.",
+      "vocabularyWordIds": ["listen", "carefully", "kindly", "valley", "opens"]
+    },
+    {
+      "id": "obj_notice_board",
+      "nameEn": "Notice Board",
+      "nameAr": "لوحة الإعلانات",
+      "kind": "notice_board",
+      "x": 3.4,
+      "z": -10.8,
+      "rotationY": -0.25,
+      "inspectTitleAr": "إعلان بوابة القرية",
+      "inspectTextEn": "The Spice Market opens at nine o'clock after you complete the village tasks.",
+      "inspectTextAr": "يفتح سوق التوابل في الساعة التاسعة بعد أن تُكمل مهام القرية.",
+      "contextClueAr": "تحتاج إلى 80% إتقان في قرية الفناء المشمس لفتح المرحلة التالية في التحديث القادم.",
+      "vocabularyWordIds": ["market", "opens", "nine", "complete", "tasks"]
+    },
+    {
+      "id": "obj_bread_basket",
+      "nameEn": "Warm Bread Basket",
+      "nameAr": "سلّة الخبز الدافئ",
+      "kind": "bread_basket",
+      "x": -9.2,
+      "z": 1.1,
+      "rotationY": 1.2,
+      "inspectTitleAr": "مخبز الصباح",
+      "inspectTextEn": "Two fresh loaves and a bottle of cool water cost only a few coins.",
+      "inspectTextAr": "رغيفان طازجان وزجاجة ماء بارد تكلّف بضع عملات فقط.",
+      "contextClueAr": "تذكّر استخدام كلمة loaves للجمع من loaf عند الحديث عن أرغفة الخبز.",
+      "vocabularyWordIds": ["fresh", "loaves", "water", "bottle", "warm"]
+    },
+    {
+      "id": "obj_village_gate",
+      "nameEn": "North Stone Gate",
+      "nameAr": "البوابة الشمالية",
+      "kind": "village_gate",
+      "x": 0,
+      "z": -19.2,
+      "rotationY": 0,
+      "inspectTitleAr": "بوابة الطريق إلى سوق التوابل",
+      "inspectTextEn": "I am sorry, I am late, could we meet after lunch near the gate?",
+      "inspectTextAr": "أعتذر لأنني تأخّرت، هل يمكن أن نلتقي بعد الغداء قرب البوابة؟",
+      "contextClueAr": "درّب نفسك على الاعتذار المهذّب واقتراح موعد بديل أمام البوابة.",
+      "encounterId": "enc_polite_apology",
+      "vocabularyWordIds": ["sorry", "late", "meet", "after", "gate"]
+    }
+  ],
+  "encounters": [
+    {
+      "id": "enc_greeting_intro",
+      "titleAr": "التعريف بالنفس أمام الشيخ كريم",
+      "situationAr": "أنت وصلت للتو إلى قرية الفناء المشمس وتريد أن تحيّي الشيخ كريم وتعرّف بنفسك كمسافر يريد تعلّم الإنجليزية.",
+      "promptEn": "Hello! I am a traveler from Egypt and I want to learn English.",
+      "promptAr": "كوّن جملة سليمة تقول فيها: مرحبًا، أنا مسافر وأريد أن أتعلّم الإنجليزية.",
+      "grammarFocusId": "a2_present_simple_intro",
+      "grammarFocusAr": "المضارع البسيط + want to + المصدر",
+      "cefr": "A2",
+      "xpReward": 45,
+      "starReward": 1,
+      "targetWordIds": ["traveler", "want", "learn", "english"],
+      "tokens": [
+        { "id": "t_hello", "text": "Hello,", "translationAr": "مرحبًا", "ipa": "/həˈloʊ/", "roleTag": "polite" },
+        { "id": "t_i", "text": "I", "translationAr": "أنا", "ipa": "/aɪ/", "roleTag": "subject" },
+        { "id": "t_am", "text": "am", "translationAr": "أكون", "ipa": "/æm/", "roleTag": "verb" },
+        { "id": "t_is", "text": "is", "translationAr": "يكون (للمفرد الغائب)", "ipa": "/ɪz/", "isDistractor": true, "roleTag": "distractor" },
+        { "id": "t_a_trav", "text": "a traveler", "translationAr": "مسافر", "ipa": "/ə ˈtræv.əl.ər/", "roleTag": "object" },
+        { "id": "t_and", "text": "and", "translationAr": "و", "ipa": "/ænd/", "roleTag": "conj" },
+        { "id": "t_want", "text": "want to", "translationAr": "أريد أن", "ipa": "/wɑːnt tə/", "roleTag": "verb" },
+        { "id": "t_wants", "text": "wants to", "translationAr": "يريد أن (للمفرد الغائب)", "ipa": "/wɑːnts tə/", "isDistractor": true, "roleTag": "distractor" },
+        { "id": "t_learn", "text": "learn", "translationAr": "أتعلّم", "ipa": "/lɜːrn/", "roleTag": "verb" },
+        { "id": "t_learning", "text": "learning", "translationAr": "تعلُّم (صيغة ing)", "ipa": "/ˈlɜːr.nɪŋ/", "isDistractor": true, "roleTag": "distractor" },
+        { "id": "t_eng", "text": "English.", "translationAr": "اللغة الإنجليزية", "ipa": "/ˈɪŋ.ɡlɪʃ/", "roleTag": "object" }
+      ],
+      "validSequences": [
+        ["t_hello", "t_i", "t_am", "t_a_trav", "t_and", "t_want", "t_learn", "t_eng"]
+      ],
+      "distractorExplanationsAr": {
+        "t_is": "الفاعل هنا هو الضمير (I) وليس (he/she/it)، لذلك نستخدم (am) بدلًا من (is).",
+        "t_wants": "لا نضيف حرف (s) للفعل في المضارع البسيط مع الضمير (I). الصواب هو (want to).",
+        "t_learning": "بعد التركيب (want to) يأتي الفعل في صورته الأساسية (المصدر) دون (ing)، أي (learn)."
+      },
+      "orderingMistakesAr": [
+        {
+          "id": "ord_i_am",
+          "patternType": "before_pair",
+          "tokenIds": ["t_am", "t_i"],
+          "explanationAr": "في الجملة الخبرية يأتي الفاعل (I) قبل الفعل المساعد (am). الترتيب (am I) يُستخدم في السؤال فقط.",
+          "tipAr": "ابدأ بـ Hello, I am..."
+        },
+        {
+          "id": "ord_learn_want",
+          "patternType": "before_pair",
+          "tokenIds": ["t_learn", "t_want"],
+          "explanationAr": "نضع فعل الرغبة (want to) أولًا ثم الفعل الثاني في المصدر (learn).",
+          "tipAr": "الترتيب الصحيح: want to learn English."
+        }
+      ],
+      "fallbackExplanationAr": "تحقّق من الترتيب: التحيّة، ثم (I am a traveler)، ثم (and want to learn English.).",
+      "hintAr": "ابدأ بـ Hello, ثم عرّف بنفسك بـ I am a traveler وبعدها أضف and want to learn English.",
+      "successReplyEn": "Wonderful! Your greeting sounds warm and very natural.",
+      "successReplyAr": "رائع! تحيّتك دافئة وطبيعية جدًا.",
+      "retryReplyEn": "Almost there—try checking the verb forms after I and want to.",
+      "retryReplyAr": "أنت قريب جدًا — جرّب مراجعة صيغة الفعل بعد I وبعد want to."
+    },
+    {
+      "id": "enc_bakery_request",
+      "titleAr": "الطلب المهذّب في المخبز",
+      "situationAr": "أنت أمام مخبز لينا وتريد طلب رغيفَي خبز طازجَين وزجاجة ماء بأسلوب مهذّب.",
+      "promptEn": "Could I have two loaves of bread and water, please?",
+      "promptAr": "كوّن طلبًا مهذّبًا للحصول على رغيفَين من الخبز وماء، من فضلك.",
+      "grammarFocusId": "a2_polite_request",
+      "grammarFocusAr": "الطلب المهذّب باستخدام Could I have ... please?",
+      "cefr": "A2",
+      "xpReward": 50,
+      "starReward": 1,
+      "targetWordIds": ["could", "loaves", "bread", "water", "please"],
+      "tokens": [
+        { "id": "t_could", "text": "Could I have", "translationAr": "هل يمكنني الحصول على", "ipa": "/kʊd aɪ hæv/", "roleTag": "polite" },
+        { "id": "t_i_want", "text": "Give me", "translationAr": "أعطني (أسلوب أمري مباشر)", "ipa": "/ɡɪv miː/", "isDistractor": true, "roleTag": "distractor" },
+        { "id": "t_two_loaves", "text": "two loaves of bread", "translationAr": "رغيفَين من الخبز", "ipa": "/tuː loʊvz əv brɛd/", "roleTag": "object" },
+        { "id": "t_two_breads", "text": "two breads", "translationAr": "خبزتان (صيغة غير صحيحة)", "ipa": "/tuː brɛdz/", "isDistractor": true, "roleTag": "distractor" },
+        { "id": "t_and_water", "text": "and some water,", "translationAr": "وبعض الماء", "ipa": "/ænd sʌm ˈwɔː.tər/", "roleTag": "object" },
+        { "id": "t_please", "text": "please?", "translationAr": "من فضلك؟", "ipa": "/pliːz/", "roleTag": "polite" },
+        { "id": "t_thanks", "text": "yesterday?", "translationAr": "أمس؟", "ipa": "/ˈjɛs.tər.deɪ/", "isDistractor": true, "roleTag": "distractor" }
+      ],
+      "validSequences": [
+        ["t_could", "t_two_loaves", "t_and_water", "t_please"]
+      ],
+      "distractorExplanationsAr": {
+        "t_i_want": "عبارة (Give me) تبدو أمرًا فظًّا عند الشراء. استخدم (Could I have) للطلب المهذّب.",
+        "t_two_breads": "كلمة (bread) غير معدودة في الإنجليزية، فلا نجمعها بـ s. نستخدم وحدة عدّ مثل (two loaves of bread).",
+        "t_thanks": "كلمة (yesterday) تدلّ على الماضي ولا تناسب سؤال طلب الطعام الآن. اختم السؤال بـ (please?)."
+      },
+      "orderingMistakesAr": [
+        {
+          "id": "ord_please_first",
+          "patternType": "before_pair",
+          "tokenIds": ["t_please", "t_could"],
+          "explanationAr": "نبدأ سؤال الطلب بـ (Could I have) ونختم بـ (please?) مع علامة الاستفهام.",
+          "tipAr": "ضع please? في نهاية السؤال."
+        },
+        {
+          "id": "ord_water_before",
+          "patternType": "before_pair",
+          "tokenIds": ["t_and_water", "t_two_loaves"],
+          "explanationAr": "الجزء (and some water,) يربط بين العنصر الأوّل والثاني، لذلك يجب أن يأتي بعد (two loaves of bread).",
+          "tipAr": "two loaves of bread ثم and some water,"
+        }
+      ],
+      "fallbackExplanationAr": "ابدأ بالطلب المهذّب (Could I have) ثم اذكر الخبز والماء واختم بـ (please?).",
+      "hintAr": "الخبز اسم غير معدود، لذا اختر two loaves of bread بدلًا من two breads.",
+      "successReplyEn": "Of course! Here are two warm loaves and cool water.",
+      "successReplyAr": "بالطبع! تفضّل رغيفَين دافئَين وماءً باردًا.",
+      "retryReplyEn": "Let's make it polite and check how we count bread.",
+      "retryReplyAr": "لنجعل الطلب أكثر لطفًا ونراجع كيف نعدّ الخبز في الإنجليزية."
+    },
+    {
+      "id": "enc_ask_directions",
+      "titleAr": "السؤال عن الطريق إلى البوابة الشمالية",
+      "situationAr": "تريد أن تسأل طارق بأدب أين تقع البوابة الشمالية وكيف تصل إليها.",
+      "promptEn": "Excuse me, how do I get to the north gate?",
+      "promptAr": "كوّن سؤالًا مهذّبًا للسؤال عن الطريق إلى البوابة الشمالية.",
+      "grammarFocusId": "a2_asking_directions",
+      "grammarFocusAr": "السؤال عن الاتجاهات: How do I get to ...?",
+      "cefr": "A2",
+      "xpReward": 50,
+      "starReward": 1,
+      "targetWordIds": ["excuse", "get", "north", "gate"],
+      "tokens": [
+        { "id": "t_excuse", "text": "Excuse me,", "translationAr": "عذرًا / لو سمحت", "ipa": "/ɪkˈskjuːz miː/", "roleTag": "polite" },
+        { "id": "t_how", "text": "how", "translationAr": "كيف", "ipa": "/haʊ/", "roleTag": "wh" },
+        { "id": "t_do_i", "text": "do I", "translationAr": "أفعل (فعل مساعد للسؤال)", "ipa": "/duː aɪ/", "roleTag": "aux" },
+        { "id": "t_i_do", "text": "I do", "translationAr": "ترتيب الجملة الخبرية", "ipa": "/aɪ duː/", "isDistractor": true, "roleTag": "distractor" },
+        { "id": "t_get_to", "text": "get to", "translationAr": "أصل إلى", "ipa": "/ɡɛt tuː/", "roleTag": "verb" },
+        { "id": "t_arrive_to", "text": "arrive to", "translationAr": "حرف جر خاطئ مع arrive", "ipa": "/əˈraɪv tuː/", "isDistractor": true, "roleTag": "distractor" },
+        { "id": "t_gate", "text": "the north gate?", "translationAr": "البوابة الشمالية؟", "ipa": "/ðə nɔːrθ ɡeɪt/", "roleTag": "object" },
+        { "id": "t_where_at", "text": "at the north?", "translationAr": "تعبير غير مكتمل", "ipa": "/æt ðə nɔːrθ/", "isDistractor": true, "roleTag": "distractor" }
+      ],
+      "validSequences": [
+        ["t_excuse", "t_how", "t_do_i", "t_get_to", "t_gate"]
+      ],
+      "distractorExplanationsAr": {
+        "t_i_do": "في السؤال نعكس الفاعل والفعل المساعد: نقول (how do I) وليس (how I do).",
+        "t_arrive_to": "الفعل (arrive) لا يأخذ حرف الجر (to) أبدًا (نقول arrive at/in). أمّا مع (to) فنستخدم (get to).",
+        "t_where_at": "الاسم المطلوب تحديده هو (the north gate?) وليس عبارة ناقصة بدون اسم المكان."
+      },
+      "orderingMistakesAr": [
+        {
+          "id": "ord_do_before_how",
+          "patternType": "before_pair",
+          "tokenIds": ["t_do_i", "t_how"],
+          "explanationAr": "كلمة الاستفهام (how) تأتي قبل الفعل المساعد (do I).",
+          "tipAr": "how + do I + get to..."
+        },
+        {
+          "id": "ord_gate_before_get",
+          "patternType": "before_pair",
+          "tokenIds": ["t_gate", "t_get_to"],
+          "explanationAr": "اذكر الفعل (get to) قبل اسم المكان (the north gate?).",
+          "tipAr": "get to the north gate?"
+        }
+      ],
+      "fallbackExplanationAr": "التركيب الصحيح للسؤال عن الطريق: Excuse me, + how + do I + get to + the north gate?",
+      "hintAr": "استخدم الفعل المساعد do I بعد how ثم get to قبل اسم المكان.",
+      "successReplyEn": "Go straight past the fountain, and the north gate is right ahead!",
+      "successReplyAr": "سر مباشرةً متجاوزًا النافورة، وستجد البوابة الشمالية أمامك مباشرة!",
+      "retryReplyEn": "Check the question word order and the preposition after get.",
+      "retryReplyAr": "راجع ترتيب السؤال وحرف الجر المناسب للوصول إلى المكان."
+    },
+    {
+      "id": "enc_past_arrival",
+      "titleAr": "حكي ما فعلته أمس بالماضي البسيط",
+      "situationAr": "سألك طارق عمّا فعلته مساء أمس عند وصولك إلى القرية.",
+      "promptEn": "Yesterday evening, I walked to the village and saw the fountain.",
+      "promptAr": "كوّن جملة في الماضي البسيط تصف وصولك سيرًا ورؤية النافورة مساء أمس.",
+      "grammarFocusId": "a2_past_simple",
+      "grammarFocusAr": "الماضي البسيط (الأفعال المنتظمة وغير المنتظمة: walked / saw)",
+      "cefr": "A2",
+      "xpReward": 55,
+      "starReward": 1,
+      "targetWordIds": ["yesterday", "walked", "village", "saw", "fountain"],
+      "tokens": [
+        { "id": "t_yest", "text": "Yesterday evening,", "translationAr": "مساء أمس", "ipa": "/ˈjɛs.tər.deɪ ˈiːv.nɪŋ/", "roleTag": "time" },
+        { "id": "t_i_walked", "text": "I walked", "translationAr": "مشيتُ", "ipa": "/aɪ wɔːkt/", "roleTag": "verb" },
+        { "id": "t_i_walk", "text": "I walk", "translationAr": "أمشي (مضارع لا يناسب أمس)", "ipa": "/aɪ wɔːk/", "isDistractor": true, "roleTag": "distractor" },
+        { "id": "t_to_village", "text": "to the village", "translationAr": "إلى القرية", "ipa": "/tuː ðə ˈvɪl.ɪdʒ/", "roleTag": "prep" },
+        { "id": "t_and_saw", "text": "and saw", "translationAr": "ورأيتُ", "ipa": "/ænd sɔː/", "roleTag": "verb" },
+        { "id": "t_and_seed", "text": "and see", "translationAr": "وأرى (مضارع غير متّسق)", "ipa": "/ænd siː/", "isDistractor": true, "roleTag": "distractor" },
+        { "id": "t_fountain", "text": "the fountain.", "translationAr": "النافورة.", "ipa": "/ðə ˈfaʊn.tən/", "roleTag": "object" }
+      ],
+      "validSequences": [
+        ["t_yest", "t_i_walked", "t_to_village", "t_and_saw", "t_fountain"],
+        ["t_i_walked", "t_to_village", "t_and_saw", "t_fountain", "t_yest"]
+      ],
+      "distractorExplanationsAr": {
+        "t_i_walk": "وجود (Yesterday evening) يعني أن الحدث في الماضي، لذلك نستخدم (walked) وليس المضارع (walk).",
+        "t_and_seed": "الفعل (see) غير منتظم وماضيه (saw)، ويجب أن يطابق زمن الجملة الماضي مثل (walked)."
+      },
+      "orderingMistakesAr": [
+        {
+          "id": "ord_saw_before_walked",
+          "patternType": "before_pair",
+          "tokenIds": ["t_and_saw", "t_i_walked"],
+          "explanationAr": "ابدأ بالحدث الأوّل (I walked to the village) ثم اربطه بـ (and saw the fountain.).",
+          "tipAr": "الربط بـ and يأتي بين الجملتين."
+        }
+      ],
+      "fallbackExplanationAr": "استخدم الماضي البسيط مع yesterday: (Yesterday evening, I walked to the village and saw the fountain.).",
+      "hintAr": "كلّ الأفعال هنا يجب أن تكون في الماضي البسيط: walked و saw.",
+      "successReplyEn": "Lovely! Both verbs stayed neatly in the past tense.",
+      "successReplyAr": "جميل جدًا! حافظتَ على الفعلين بدقّة في زمن الماضي البسيط.",
+      "retryReplyEn": "Remember that yesterday evening puts both actions in the past.",
+      "retryReplyAr": "تذكّر أن عبارة (yesterday evening) تتطلّب وضع الفعلين في الماضي."
+    },
+    {
+      "id": "enc_daily_routine",
+      "titleAr": "وصف روتين التعلّم اليومي",
+      "situationAr": "نادية الكاتبة تسألك متى وكيف تتدرّب على اللغة الإنجليزية كل يوم.",
+      "promptEn": "I usually practice English every morning before breakfast.",
+      "promptAr": "كوّن جملة تصف عادتك اليومية في ممارسة الإنجليزية كل صباح.",
+      "grammarFocusId": "a2_frequency_adverb",
+      "grammarFocusAr": "ظروف التكرار: موضع usually قبل الفعل الأساسي",
+      "cefr": "A2",
+      "xpReward": 55,
+      "starReward": 1,
+      "targetWordIds": ["usually", "practice", "morning", "breakfast"],
+      "tokens": [
+        { "id": "t_i", "text": "I", "translationAr": "أنا", "ipa": "/aɪ/", "roleTag": "subject" },
+        { "id": "t_usually", "text": "usually", "translationAr": "عادةً", "ipa": "/ˈjuː.ʒu.ə.li/", "roleTag": "adverb" },
+        { "id": "t_practice", "text": "practice", "translationAr": "أتدرّب / أمارس", "ipa": "/ˈpræk.tɪs/", "roleTag": "verb" },
+        { "id": "t_am_prac", "text": "am practicing", "translationAr": "أتدرّب الآن (مستمر لا يناسب العادة)", "ipa": "/æm ˈpræk.tɪs.ɪŋ/", "isDistractor": true, "roleTag": "distractor" },
+        { "id": "t_english", "text": "English", "translationAr": "الإنجليزية", "ipa": "/ˈɪŋ.ɡlɪʃ/", "roleTag": "object" },
+        { "id": "t_every_morn", "text": "every morning.", "translationAr": "كلّ صباح.", "ipa": "/ˈɛv.ri ˈmɔːr.nɪŋ/", "roleTag": "time" },
+        { "id": "t_at_morn", "text": "in every morning.", "translationAr": "حرف جر زائد مع every", "ipa": "/ɪn ˈɛv.ri ˈmɔːr.nɪŋ/", "isDistractor": true, "roleTag": "distractor" }
+      ],
+      "validSequences": [
+        ["t_i", "t_usually", "t_practice", "t_english", "t_every_morn"],
+        ["t_every_morn", "t_i", "t_usually", "t_practice", "t_english"],
+        ["t_usually", "t_i", "t_practice", "t_english", "t_every_morn"]
+      ],
+      "distractorExplanationsAr": {
+        "t_am_prac": "نستخدم المضارع البسيط (practice) مع العادات اليومية و(every morning)، وليس المضارع المستمر (am practicing).",
+        "t_at_morn": "لا نضع حرف الجر (in) قبل كلمة (every). نقول مباشرةً (every morning)."
+      },
+      "orderingMistakesAr": [
+        {
+          "id": "ord_prac_before_usually",
+          "patternType": "before_pair",
+          "tokenIds": ["t_practice", "t_usually"],
+          "explanationAr": "ظرف التكرار (usually) يأتي عادةً قبل الفعل الأساسي (practice)، وليس بعده.",
+          "tipAr": "الترتيب الطبيعي: I usually practice..."
+        }
+      ],
+      "fallbackExplanationAr": "رتّب الجملة: الفاعل (I)، ثم ظرف التكرار (usually)، ثم الفعل (practice)، ثم (English every morning.).",
+      "hintAr": "ضع usually قبل practice، ولا تستخدم حرف الجر in مع every morning.",
+      "successReplyEn": "Great habit! Daily rhythm makes new words stick naturally.",
+      "successReplyAr": "عادة رائعة! الممارسة اليومية تجعل الكلمات الجديدة تثبت بسلاسة.",
+      "retryReplyEn": "Check where usually sits and choose the tense for habits.",
+      "retryReplyAr": "تأكّد من موضع usually واختر الزمن المناسب للعادات اليومية."
+    },
+    {
+      "id": "enc_polite_apology",
+      "titleAr": "الاعتذار المهذّب واقتراح موعد بديل",
+      "situationAr": "أمام البوابة الشمالية تريد الاعتذار لأنك تأخّرت وتقترح لقاءً بعد الغداء.",
+      "promptEn": "I am sorry I am late; shall we meet after lunch?",
+      "promptAr": "كوّن جملة اعتذار مهذّب عن التأخير واقترح اللقاء بعد الغداء.",
+      "grammarFocusId": "a2_apology_suggestion",
+      "grammarFocusAr": "الاعتذار واقتراح بديل: I'm sorry I'm late. Can we meet ...?",
+      "cefr": "A2",
+      "xpReward": 60,
+      "starReward": 1,
+      "targetWordIds": ["sorry", "late", "meet", "after"],
+      "tokens": [
+        { "id": "t_sorry", "text": "I am sorry", "translationAr": "أنا آسف / أعتذر", "ipa": "/aɪ æm ˈsɑːr.i/", "roleTag": "polite" },
+        { "id": "t_late", "text": "I am late.", "translationAr": "أنني تأخّرت.", "ipa": "/aɪ æm leɪt/", "roleTag": "clause" },
+        { "id": "t_can_we", "text": "Can we", "translationAr": "هل يمكننا", "ipa": "/kæn wiː/", "roleTag": "aux" },
+        { "id": "t_we_can", "text": "We can", "translationAr": "يمكننا (ترتيب خبري لا يناسب السؤال)", "ipa": "/wiː kæn/", "isDistractor": true, "roleTag": "distractor" },
+        { "id": "t_meet", "text": "meet", "translationAr": "نلتقي", "ipa": "/miːt/", "roleTag": "verb" },
+        { "id": "t_met", "text": "met", "translationAr": "التقينا (ماضٍ لا يأتي بعد can)", "ipa": "/mɛt/", "isDistractor": true, "roleTag": "distractor" },
+        { "id": "t_after", "text": "after lunch?", "translationAr": "بعد الغداء؟", "ipa": "/ˈæf.tər lʌntʃ/", "roleTag": "time" }
+      ],
+      "validSequences": [
+        ["t_sorry", "t_late", "t_can_we", "t_meet", "t_after"]
+      ],
+      "distractorExplanationsAr": {
+        "t_we_can": "لتحويل الاقتراح إلى سؤال مهذّب نضع (Can) قبل الفاعل: (Can we meet...؟) وليس (We can).",
+        "t_met": "بعد الأفعال الناقصة مثل (can) يأتي الفعل في المصدر الأساسي (meet) وليس الماضي (met)."
+      },
+      "orderingMistakesAr": [
+        {
+          "id": "ord_late_before_sorry",
+          "patternType": "before_pair",
+          "tokenIds": ["t_late", "t_sorry"],
+          "explanationAr": "ابدأ بالاعتذار (I am sorry) ثم وضّح السبب (I am late.).",
+          "tipAr": "I am sorry I am late."
+        },
+        {
+          "id": "ord_after_before_meet",
+          "patternType": "before_pair",
+          "tokenIds": ["t_after", "t_meet"],
+          "explanationAr": "الفعل (meet) يأتي مباشرةً بعد (Can we)، ثم يأتي الوقت (after lunch?).",
+          "tipAr": "Can we meet after lunch?"
+        }
+      ],
+      "fallbackExplanationAr": "ابدأ بالاعتذار (I am sorry I am late.) ثم اقترح الموعد بسؤال (Can we meet after lunch?).",
+      "hintAr": "استخدم Can we متبوعة بالفعل في المصدر (meet) لاقتراح الوقت.",
+      "successReplyEn": "No problem at all! See you right after lunch at the gate.",
+      "successReplyAr": "لا مشكلة إطلاقًا! أراك بعد الغداء مباشرةً عند البوابة.",
+      "retryReplyEn": "Make sure the second part is a polite question with a base verb.",
+      "retryReplyAr": "تأكّد من أن الجزء الثاني سؤال مهذّب ويستخدم الفعل في المصدر."
+    }
+  ],
+  "lexicon": {
+    "hello": {
+      "id": "hello",
+      "word": "hello",
+      "display": "Hello",
+      "ipa": "/həˈloʊ/",
+      "translationAr": "مرحبًا",
+      "partOfSpeechAr": "تحيّة",
+      "exampleEn": "Hello, welcome to our sunlit village!",
+      "exampleAr": "مرحبًا، أهلًا بك في قريتنا المشمسة!",
+      "cefr": "A2"
+    },
+    "good": {
+      "id": "good",
+      "word": "good",
+      "display": "good",
+      "ipa": "/ɡʊd/",
+      "translationAr": "جيد / طيّب",
+      "partOfSpeechAr": "صفة",
+      "exampleEn": "Good morning, Elder Karim!",
+      "exampleAr": "صباح الخير أيها الشيخ كريم!",
+      "cefr": "A2"
+    },
+    "morning": {
+      "id": "morning",
+      "word": "morning",
+      "display": "morning",
+      "ipa": "/ˈmɔːr.nɪŋ/",
+      "translationAr": "صباح",
+      "partOfSpeechAr": "اسم",
+      "exampleEn": "I study English every morning.",
+      "exampleAr": "أدرس الإنجليزية كل صباح.",
+      "cefr": "A2"
+    },
+    "welcome": {
+      "id": "welcome",
+      "word": "welcome",
+      "display": "Welcome",
+      "ipa": "/ˈwɛl.kəm/",
+      "translationAr": "أهلًا وسهلًا / مرحبًا",
+      "partOfSpeechAr": "فعل / تحيّة",
+      "exampleEn": "Welcome to Sunlit Village!",
+      "exampleAr": "مرحبًا بك في قرية الفناء المشمس!",
+      "cefr": "A2"
+    },
+    "traveler": {
+      "id": "traveler",
+      "word": "traveler",
+      "display": "traveler",
+      "ipa": "/ˈtræv.əl.ər/",
+      "translationAr": "مسافر / رحّالة",
+      "partOfSpeechAr": "اسم",
+      "exampleEn": "The traveler stopped beside the fountain.",
+      "exampleAr": "توقّف المسافر بجانب النافورة.",
+      "cefr": "A2"
+    },
+    "want": {
+      "id": "want",
+      "word": "want",
+      "display": "want",
+      "ipa": "/wɑːnt/",
+      "translationAr": "يريد",
+      "partOfSpeechAr": "فعل",
+      "exampleEn": "I want to learn new expressions.",
+      "exampleAr": "أريد أن أتعلّم تعبيرات جديدة.",
+      "cefr": "A2"
+    },
+    "learn": {
+      "id": "learn",
+      "word": "learn",
+      "display": "learn",
+      "ipa": "/lɜːrn/",
+      "translationAr": "يتعلّم",
+      "partOfSpeechAr": "فعل",
+      "exampleEn": "We learn faster through real dialogue.",
+      "exampleAr": "نتعلّم أسرع من خلال الحوار الحقيقي.",
+      "cefr": "A2"
+    },
+    "english": {
+      "id": "english",
+      "word": "english",
+      "display": "English",
+      "ipa": "/ˈɪŋ.ɡlɪʃ/",
+      "translationAr": "اللغة الإنجليزية",
+      "partOfSpeechAr": "اسم",
+      "exampleEn": "She speaks clear English with visitors.",
+      "exampleAr": "تتحدّث إنجليزية واضحة مع الزوّار.",
+      "cefr": "A2"
+    },
+    "village": {
+      "id": "village",
+      "word": "village",
+      "display": "village",
+      "ipa": "/ˈvɪl.ɪdʒ/",
+      "translationAr": "قرية",
+      "partOfSpeechAr": "اسم",
+      "exampleEn": "This village has a peaceful courtyard.",
+      "exampleAr": "لهذه القرية فناء هادئ.",
+      "cefr": "A2"
+    },
+    "market": {
+      "id": "market",
+      "word": "market",
+      "display": "market",
+      "ipa": "/ˈmɑːr.kɪt/",
+      "translationAr": "سوق",
+      "partOfSpeechAr": "اسم",
+      "exampleEn": "The Spice Market lies beyond the north gate.",
+      "exampleAr": "يقع سوق التوابل خلف البوابة الشمالية.",
+      "cefr": "A2"
+    },
+    "gate": {
+      "id": "gate",
+      "word": "gate",
+      "display": "gate",
+      "ipa": "/ɡeɪt/",
+      "translationAr": "بوابة",
+      "partOfSpeechAr": "اسم",
+      "exampleEn": "Wait for me near the stone gate.",
+      "exampleAr": "انتظرني قرب البوابة الحجرية.",
+      "cefr": "A2"
+    },
+    "north": {
+      "id": "north",
+      "word": "north",
+      "display": "north",
+      "ipa": "/nɔːrθ/",
+      "translationAr": "الشمال / شمالي",
+      "partOfSpeechAr": "اسم / صفة",
+      "exampleEn": "Walk north past the fountain.",
+      "exampleAr": "سر شمالًا متجاوزًا النافورة.",
+      "cefr": "A2"
+    },
+    "could": {
+      "id": "could",
+      "word": "could",
+      "display": "Could",
+      "ipa": "/kʊd/",
+      "translationAr": "هل يمكن (للطلب المهذّب)",
+      "partOfSpeechAr": "فعل ناقص",
+      "exampleEn": "Could I have some warm bread, please?",
+      "exampleAr": "هل يمكنني الحصول على خبز دافئ من فضلك؟",
+      "cefr": "A2"
+    },
+    "fresh": {
+      "id": "fresh",
+      "word": "fresh",
+      "display": "fresh",
+      "ipa": "/frɛʃ/",
+      "translationAr": "طازج",
+      "partOfSpeechAr": "صفة",
+      "exampleEn": "Lina bakes fresh bread every day.",
+      "exampleAr": "تخبز لينا خبزًا طازجًا كل يوم.",
+      "cefr": "A2"
+    },
+    "bread": {
+      "id": "bread",
+      "word": "bread",
+      "display": "bread",
+      "ipa": "/brɛd/",
+      "translationAr": "خبز (غير معدود)",
+      "partOfSpeechAr": "اسم غير معدود",
+      "exampleEn": "The bread smells wonderful today.",
+      "exampleAr": "رائحة الخبز رائعة اليوم.",
+      "cefr": "A2"
+    },
+    "loaves": {
+      "id": "loaves",
+      "word": "loaves",
+      "display": "loaves",
+      "ipa": "/loʊvz/",
+      "translationAr": "أرغفة (جمع loaf)",
+      "partOfSpeechAr": "اسم جمع",
+      "exampleEn": "Please give me two loaves of bread.",
+      "exampleAr": "أعطني رغيفَين من الخبز من فضلك.",
+      "cefr": "A2"
+    },
+    "warm": {
+      "id": "warm",
+      "word": "warm",
+      "display": "warm",
+      "ipa": "/wɔːrm/",
+      "translationAr": "دافئ",
+      "partOfSpeechAr": "صفة",
+      "exampleEn": "Herbal tea keeps us warm.",
+      "exampleAr": "شاي الأعشاب يبقينا دافئين.",
+      "cefr": "A2"
+    },
+    "water": {
+      "id": "water",
+      "word": "water",
+      "display": "water",
+      "ipa": "/ˈwɔː.tər/",
+      "translationAr": "ماء",
+      "partOfSpeechAr": "اسم غير معدود",
+      "exampleEn": "Cool water from the well is refreshing.",
+      "exampleAr": "الماء البارد من البئر منعش.",
+      "cefr": "A2"
+    },
+    "please": {
+      "id": "please",
+      "word": "please",
+      "display": "please",
+      "ipa": "/pliːz/",
+      "translationAr": "من فضلك",
+      "partOfSpeechAr": "عبارة لباقة",
+      "exampleEn": "Speak slowly, please.",
+      "exampleAr": "تحدّث ببطء من فضلك.",
+      "cefr": "A2"
+    },
+    "excuse": {
+      "id": "excuse",
+      "word": "excuse",
+      "display": "Excuse",
+      "ipa": "/ɪkˈskjuːz/",
+      "translationAr": "اعذرني / لو سمحت",
+      "partOfSpeechAr": "فعل",
+      "exampleEn": "Excuse me, where is the bakery?",
+      "exampleAr": "لو سمحت، أين المخبز؟",
+      "cefr": "A2"
+    },
+    "get": {
+      "id": "get",
+      "word": "get",
+      "display": "get",
+      "ipa": "/ɡɛt/",
+      "translationAr": "يصل (مع to) / يحصل على",
+      "partOfSpeechAr": "فعل",
+      "exampleEn": "How do I get to the market gate?",
+      "exampleAr": "كيف أصل إلى بوابة السوق؟",
+      "cefr": "A2"
+    },
+    "fountain": {
+      "id": "fountain",
+      "word": "fountain",
+      "display": "fountain",
+      "ipa": "/ˈfaʊn.tən/",
+      "translationAr": "نافورة",
+      "partOfSpeechAr": "اسم",
+      "exampleEn": "Meet me beside the central fountain.",
+      "exampleAr": "قابلني بجانب النافورة المركزية.",
+      "cefr": "A2"
+    },
+    "yesterday": {
+      "id": "yesterday",
+      "word": "yesterday",
+      "display": "yesterday",
+      "ipa": "/ˈjɛs.tər.deɪ/",
+      "translationAr": "أمس",
+      "partOfSpeechAr": "ظرف زمان",
+      "exampleEn": "Yesterday I arrived in the village.",
+      "exampleAr": "وصلتُ إلى القرية أمس.",
+      "cefr": "A2"
+    },
+    "walked": {
+      "id": "walked",
+      "word": "walked",
+      "display": "walked",
+      "ipa": "/wɔːkt/",
+      "translationAr": "مشى / مشيتُ (ماضي walk)",
+      "partOfSpeechAr": "فعل ماضٍ",
+      "exampleEn": "I walked along the stone path.",
+      "exampleAr": "مشيتُ على الممر الحجري.",
+      "cefr": "A2"
+    },
+    "saw": {
+      "id": "saw",
+      "word": "saw",
+      "display": "saw",
+      "ipa": "/sɔː/",
+      "translationAr": "رأى / رأيتُ (ماضي see)",
+      "partOfSpeechAr": "فعل ماضٍ غير منتظم",
+      "exampleEn": "I saw the tall tower from afar.",
+      "exampleAr": "رأيتُ البرج العالي من بعيد.",
+      "cefr": "A2"
+    },
+    "usually": {
+      "id": "usually",
+      "word": "usually",
+      "display": "usually",
+      "ipa": "/ˈjuː.ʒu.ə.li/",
+      "translationAr": "عادةً",
+      "partOfSpeechAr": "ظرف تكرار",
+      "exampleEn": "I usually review words before sleep.",
+      "exampleAr": "عادةً أراجع الكلمات قبل النوم.",
+      "cefr": "A2"
+    },
+    "practice": {
+      "id": "practice",
+      "word": "practice",
+      "display": "practice",
+      "ipa": "/ˈpræk.tɪs/",
+      "translationAr": "يتدرّب / يمارس",
+      "partOfSpeechAr": "فعل",
+      "exampleEn": "Practice a little every single day.",
+      "exampleAr": "تدرّب قليلًا كل يوم.",
+      "cefr": "A2"
+    },
+    "breakfast": {
+      "id": "breakfast",
+      "word": "breakfast",
+      "display": "breakfast",
+      "ipa": "/ˈbrɛk.fəst/",
+      "translationAr": "الإفطار",
+      "partOfSpeechAr": "اسم",
+      "exampleEn": "We drink tea after breakfast.",
+      "exampleAr": "نشرب الشاي بعد الإفطار.",
+      "cefr": "A2"
+    },
+    "sorry": {
+      "id": "sorry",
+      "word": "sorry",
+      "display": "sorry",
+      "ipa": "/ˈsɑːr.i/",
+      "translationAr": "آسف / أعتذر",
+      "partOfSpeechAr": "صفة",
+      "exampleEn": "I am sorry for the delay.",
+      "exampleAr": "أنا آسف على التأخير.",
+      "cefr": "A2"
+    },
+    "late": {
+      "id": "late",
+      "word": "late",
+      "display": "late",
+      "ipa": "/leɪt/",
+      "translationAr": "متأخّر",
+      "partOfSpeechAr": "صفة / ظرف",
+      "exampleEn": "He arrived late because of the rain.",
+      "exampleAr": "وصل متأخّرًا بسبب المطر.",
+      "cefr": "A2"
+    },
+    "meet": {
+      "id": "meet",
+      "word": "meet",
+      "display": "meet",
+      "ipa": "/miːt/",
+      "translationAr": "يلتقي / يقابل",
+      "partOfSpeechAr": "فعل",
+      "exampleEn": "Can we meet after lunch?",
+      "exampleAr": "هل يمكن أن نلتقي بعد الغداء؟",
+      "cefr": "A2"
+    },
+    "after": {
+      "id": "after",
+      "word": "after",
+      "display": "after",
+      "ipa": "/ˈæf.tər/",
+      "translationAr": "بعد",
+      "partOfSpeechAr": "حرف جر",
+      "exampleEn": "Walk past the well after you enter.",
+      "exampleAr": "تجاوز البئر بعد أن تدخل.",
+      "cefr": "A2"
+    },
+    "listen": {
+      "id": "listen",
+      "word": "listen",
+      "display": "Listen",
+      "ipa": "/ˈlɪs.ən/",
+      "translationAr": "استمع",
+      "partOfSpeechAr": "فعل",
+      "exampleEn": "Listen carefully to the pronunciation.",
+      "exampleAr": "استمع بعناية إلى النطق.",
+      "cefr": "A2"
+    },
+    "carefully": {
+      "id": "carefully",
+      "word": "carefully",
+      "display": "carefully",
+      "ipa": "/ˈkɛr.fə.li/",
+      "translationAr": "بعناية / بحذر",
+      "partOfSpeechAr": "ظرف حال",
+      "exampleEn": "Read the clue carefully before answering.",
+      "exampleAr": "اقرأ التلميح بعناية قبل الإجابة.",
+      "cefr": "A2"
+    },
+    "kindly": {
+      "id": "kindly",
+      "word": "kindly",
+      "display": "kindly",
+      "ipa": "/ˈkaɪnd.li/",
+      "translationAr": "بلطف",
+      "partOfSpeechAr": "ظرف حال",
+      "exampleEn": "Speak kindly to everyone in the village.",
+      "exampleAr": "تحدّث بلطف مع الجميع في القرية.",
+      "cefr": "A2"
+    },
+    "valley": {
+      "id": "valley",
+      "word": "valley",
+      "display": "valley",
+      "ipa": "/ˈvæl.i/",
+      "translationAr": "وادي",
+      "partOfSpeechAr": "اسم",
+      "exampleEn": "The village sits inside a sunny valley.",
+      "exampleAr": "تقع القرية داخل وادٍ مشمس.",
+      "cefr": "A2"
+    },
+    "opens": {
+      "id": "opens",
+      "word": "opens",
+      "display": "opens",
+      "ipa": "/ˈoʊ.pənz/",
+      "translationAr": "يفتح (مضارع للمفرد)",
+      "partOfSpeechAr": "فعل",
+      "exampleEn": "The market opens early in the morning.",
+      "exampleAr": "يفتح السوق باكرًا في الصباح.",
+      "cefr": "A2"
+    },
+    "nine": {
+      "id": "nine",
+      "word": "nine",
+      "display": "nine",
+      "ipa": "/naɪn/",
+      "translationAr": "تسعة",
+      "partOfSpeechAr": "رقم",
+      "exampleEn": "The gate opens at nine o'clock.",
+      "exampleAr": "تفتح البوابة الساعة التاسعة.",
+      "cefr": "A2"
+    },
+    "complete": {
+      "id": "complete",
+      "word": "complete",
+      "display": "complete",
+      "ipa": "/kəmˈpliːt/",
+      "translationAr": "يكمل / ينهي",
+      "partOfSpeechAr": "فعل",
+      "exampleEn": "Complete eighty percent to unlock the next zone.",
+      "exampleAr": "أكمل ثمانين بالمئة لفتح المنطقة التالية.",
+      "cefr": "A2"
+    },
+    "tasks": {
+      "id": "tasks",
+      "word": "tasks",
+      "display": "tasks",
+      "ipa": "/tæsks/",
+      "translationAr": "مهام",
+      "partOfSpeechAr": "اسم جمع",
+      "exampleEn": "Finish the village tasks first.",
+      "exampleAr": "أنهِ مهام القرية أولًا.",
+      "cefr": "A2"
+    },
+    "bottle": {
+      "id": "bottle",
+      "word": "bottle",
+      "display": "bottle",
+      "ipa": "/ˈbɑː.təl/",
+      "translationAr": "زجاجة",
+      "partOfSpeechAr": "اسم",
+      "exampleEn": "Bring a bottle of water for the walk.",
+      "exampleAr": "أحضر زجاجة ماء للمشي.",
+      "cefr": "A2"
+    },
+    "politely": {
+      "id": "politely",
+      "word": "politely",
+      "display": "politely",
+      "ipa": "/pəˈlaɪt.li/",
+      "translationAr": "بأدب / بلباقة",
+      "partOfSpeechAr": "ظرف حال",
+      "exampleEn": "Always ask politely inside the bakery.",
+      "exampleAr": "اطلب دائمًا بأدب داخل المخبز.",
+      "cefr": "A2"
+    },
+    "signpost": {
+      "id": "signpost",
+      "word": "signpost",
+      "display": "signpost",
+      "ipa": "/ˈsaɪn.poʊst/",
+      "translationAr": "لافتة إرشادية",
+      "partOfSpeechAr": "اسم",
+      "exampleEn": "Check the signpost beside the path.",
+      "exampleAr": "تفقّد اللافتة الإرشادية بجانب الممر.",
+      "cefr": "A2"
+    },
+    "together": {
+      "id": "together",
+      "word": "together",
+      "display": "together",
+      "ipa": "/təˈɡɛð.ər/",
+      "translationAr": "معًا",
+      "partOfSpeechAr": "ظرف",
+      "exampleEn": "Let's read the map together.",
+      "exampleAr": "لنقرأ الخريطة معًا.",
+      "cefr": "A2"
+    }
+  }
+}

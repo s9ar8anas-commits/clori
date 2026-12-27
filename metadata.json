@@ -1,0 +1,6 @@
+{
+  "name": "Echoes of Babel",
+  "description": "لعبة مغامرة ثلاثية الأبعاد لتعلّم اللغة الإنجليزية (CEFR A2–B2) بواجهة عربية كاملة وتعمل بدون إنترنت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

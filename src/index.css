@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+:root {
+  --font-ar: "Segoe UI", "Noto Sans Arabic", "Geeza Pro", "Tahoma", "Arial", system-ui, sans-serif;
+  --font-en: "Palatino Linotype", "Book Antiqua", "Georgia", serif;
+  --font-ui-en: "Trebuchet MS", "Segoe UI", "Liberation Sans", system-ui, sans-serif;
+  --font-mono: "ui-monospace", "SFMono-Regular", "Menlo", "Consolas", monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #1c201e;
+    color: #f4efe6;
+    font-family: var(--font-ar);
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior: none;
+    user-select: none;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font-family: inherit;
+  }
+
+  input,
+  textarea {
+    user-select: text;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid #d9a05b;
+    outline-offset: 2px;
+  }
+}
+
+.font-en-display {
+  font-family: var(--font-en);
+}
+
+.font-en-ui {
+  font-family: var(--font-ui-en);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.ltr-inline {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.hud-surface {
+  background-color: rgba(24, 28, 25, 0.88);
+  border: 1px solid rgba(217, 160, 91, 0.34);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.hud-surface-warm {
+  background-color: rgba(246, 239, 226, 0.96);
+  border: 1px solid rgba(112, 82, 48, 0.28);
+  color: #241c14;
+  box-shadow: 0 12px 36px rgba(10, 12, 10, 0.42);
+}
+
+.modal-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(217, 160, 91, 0.45) rgba(20, 24, 21, 0.3);
+}
+
+.modal-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.modal-scroll::-webkit-scrollbar-track {
+  background: rgba(20, 24, 21, 0.3);
+}
+
+.modal-scroll::-webkit-scrollbar-thumb {
+  background: rgba(217, 160, 91, 0.45);
+  border-radius: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
