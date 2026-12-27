@@ -1,0 +1,106 @@
+name: Build Android APK
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      npm_config_legacy_peer_deps: "true"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Setup Java 21 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: "temurin"
+          java-version: "21"
+
+      - name: Setup Android SDK
+        run: |
+          SDK_ROOT="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          echo "ANDROID_HOME=$SDK_ROOT" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$SDK_ROOT" >> "$GITHUB_ENV"
+          SDKMANAGER="$(find "$SDK_ROOT/cmdline-tools" -name sdkmanager -type f 2>/dev/null | sort -V | tail -n 1)"
+          if [ -z "$SDKMANAGER" ]; then
+            echo "sdkmanager not found under $SDK_ROOT/cmdline-tools" >&2
+            exit 1
+          fi
+          yes | "$SDKMANAGER" --licenses > /dev/null || true
+          "$SDKMANAGER" "platform-tools" "platforms;android-35" "build-tools;35.0.0"
+
+      - name: Locate project root (package.json)
+        id: locate
+        run: |
+          if [ -f package.json ]; then
+            APP_DIR="."
+          else
+            FOUND="$(find . -maxdepth 3 -name package.json -not -path '*/node_modules/*' | head -n 1)"
+            if [ -z "$FOUND" ]; then
+              echo "::error::No package.json found in this repository."
+              exit 1
+            fi
+            APP_DIR="$(dirname "$FOUND")"
+          fi
+          echo "app_dir=$APP_DIR" >> "$GITHUB_OUTPUT"
+
+      - name: Install web dependencies
+        working-directory: ${{ steps.locate.outputs.app_dir }}
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci --legacy-peer-deps || npm install --legacy-peer-deps
+          else
+            npm install --legacy-peer-deps
+          fi
+
+      - name: Type-check & build Vite web app
+        working-directory: ${{ steps.locate.outputs.app_dir }}
+        run: |
+          npm run lint
+          npm run build
+
+      - name: Install Capacitor (if not already in package.json)
+        working-directory: ${{ steps.locate.outputs.app_dir }}
+        run: |
+          if ! node -e "const p=require('./package.json'); process.exit(p.dependencies && p.dependencies['@capacitor/core'] ? 0 : 1)"; then
+            npm install --no-save --legacy-peer-deps @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
+          fi
+
+      - name: Create & sync Android project
+        working-directory: ${{ steps.locate.outputs.app_dir }}
+        run: |
+          if [ ! -f capacitor.config.json ] && [ ! -f capacitor.config.ts ]; then
+            npx cap init "Echoes of Babel" "com.echoesofbabel.app" --web-dir dist
+          fi
+          if [ ! -d android ]; then
+            npx cap add android
+          fi
+          npx cap sync android
+
+      - name: Build Debug APK
+        working-directory: ${{ steps.locate.outputs.app_dir }}/android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: echoes-of-babel-debug-apk
+          path: ${{ steps.locate.outputs.app_dir }}/android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+          retention-days: 30
