@@ -1,0 +1,21 @@
+- name: Install web dependencies
+        working-directory: ${{ steps.locate.outputs.app_dir }}
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci --legacy-peer-deps || npm install --legacy-peer-deps
+          else
+            npm install --legacy-peer-deps
+          fi
+
+      - name: Type-check & build Vite web app
+        working-directory: ${{ steps.locate.outputs.app_dir }}
+        run: |
+          npm run lint
+          npm run build
+
+      - name: Install Capacitor (if not already in package.json)
+        working-directory: ${{ steps.locate.outputs.app_dir }}
+        run: |
+          if ! node -e "const p=require('./package.json'); process.exit(p.dependencies && p.dependencies['@capacitor/core'] ? 0 : 1)"; then
+            npm install --no-save --legacy-peer-deps @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
+          fi
